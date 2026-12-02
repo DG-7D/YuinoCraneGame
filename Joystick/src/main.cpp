@@ -118,11 +118,11 @@ void sendSignal(int8_t x_input, int8_t y_input) {
     switch(x_input) {
         case 1:
             // Serial.println("X: RIGHT");
-            bitSet(state_now, 0);
+            bitSet(state_now, 4);
             break;
         case -1:
             // Serial.println("X: LEFT");
-            bitSet(state_now, 1);
+            bitSet(state_now, 5);
             break;
         default:
             break;
